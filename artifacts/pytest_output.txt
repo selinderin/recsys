@@ -1,0 +1,49 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/movielens-recsys
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1
+collecting ... collected 38 items
+
+tests/test_api.py::test_root PASSED                                      [  2%]
+tests/test_api.py::test_health PASSED                                    [  5%]
+tests/test_api.py::test_models_list PASSED                               [  7%]
+tests/test_api.py::test_movie_lookup PASSED                              [ 10%]
+tests/test_api.py::test_unknown_movie PASSED                             [ 13%]
+tests/test_api.py::test_recommend_every_model[Popular] PASSED            [ 15%]
+tests/test_api.py::test_recommend_every_model[Trending] PASSED           [ 18%]
+tests/test_api.py::test_recommend_every_model[GenrePopular] PASSED       [ 21%]
+tests/test_api.py::test_recommend_every_model[WatchedNext] PASSED        [ 23%]
+tests/test_api.py::test_recommend_every_model[ContentBased] PASSED       [ 26%]
+tests/test_api.py::test_recommend_every_model[ItemKNN] PASSED            [ 28%]
+tests/test_api.py::test_recommend_every_model[UserKNN] PASSED            [ 31%]
+tests/test_api.py::test_recommend_every_model[PureSVD] PASSED            [ 34%]
+tests/test_api.py::test_recommend_every_model[Hybrid] PASSED             [ 36%]
+tests/test_api.py::test_recommend_every_model[HSTU] PASSED               [ 39%]
+tests/test_api.py::test_recommend_excludes_seen PASSED                   [ 42%]
+tests/test_api.py::test_recommend_scores_sorted PASSED                   [ 44%]
+tests/test_api.py::test_recommend_unknown_user PASSED                    [ 47%]
+tests/test_api.py::test_recommend_unknown_model PASSED                   [ 50%]
+tests/test_api.py::test_recommend_bad_k PASSED                           [ 52%]
+tests/test_api.py::test_history_recommendation PASSED                    [ 55%]
+tests/test_api.py::test_history_empty_rejected PASSED                    [ 57%]
+tests/test_api.py::test_history_unknown_movie PASSED                     [ 60%]
+tests/test_api.py::test_cold_start PASSED                                [ 63%]
+tests/test_api.py::test_cold_start_bad_genre PASSED                      [ 65%]
+tests/test_api.py::test_similar PASSED                                   [ 68%]
+tests/test_api.py::test_watched_next PASSED                              [ 71%]
+tests/test_api.py::test_popular_and_genre PASSED                         [ 73%]
+tests/test_api.py::test_trending PASSED                                  [ 76%]
+tests/test_api.py::test_feedback_and_monitoring PASSED                   [ 78%]
+tests/test_api.py::test_feedback_bad_event PASSED                        [ 81%]
+tests/test_models.py::test_dataset_shape PASSED                          [ 84%]
+tests/test_models.py::test_split_is_leave_last_out PASSED                [ 86%]
+tests/test_models.py::test_metrics_perfect_and_worst PASSED              [ 89%]
+tests/test_models.py::test_models_score_shape[Popular] PASSED            [ 92%]
+tests/test_models.py::test_models_score_shape[WatchedNext] PASSED        [ 94%]
+tests/test_models.py::test_models_score_shape[ItemKNN] PASSED            [ 97%]
+tests/test_models.py::test_models_score_shape[PureSVD] PASSED            [100%]
+
+============================= 38 passed in 13.32s ==============================
